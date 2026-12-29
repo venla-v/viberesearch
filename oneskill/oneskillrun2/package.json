@@ -1,0 +1,12 @@
+{
+  "name": "gymlog",
+  "private": true,
+  "description": "Gym workout app: Expo (iOS/Android/web) + Node API. See README.md.",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix app install",
+    "server": "npm --prefix server start",
+    "web": "npm --prefix app run web",
+    "test": "npm --prefix app test && npm --prefix server test",
+    "typecheck": "npm --prefix app run typecheck && npm --prefix server run typecheck"
+  }
+}

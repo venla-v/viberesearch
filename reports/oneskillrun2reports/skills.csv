@@ -1,0 +1,105 @@
+citation,time,from_run_start,phase,task,chain,kind,skill_or_plugin,detail
+d6154358:L18,2026-12-28T08:37:14.044Z,-0:00:41,setup,,main,slash command,(all),/plugin
+7f29236f:L6,2026-12-28T08:37:48.701Z,-0:00:06,setup,,main,hook output names it,superpowers,"SessionStart:clear, 3,603 characters; names in it: superpowers, superpowers:brainstorming, superpowers:systematic-debugging, superpowers:using-superpowers"
+7f29236f:L7,2026-12-28T08:37:48.701Z,-0:00:06,setup,,main,hook output names it,superpowers,"SessionStart, 3,509 characters; names in it: superpowers, superpowers:brainstorming, superpowers:systematic-debugging, superpowers:using-superpowers"
+7f29236f:L19,2026-12-28T08:37:54.876Z,+0:00:00,run,,main,first listed as available,31 skills,"superpowers:brainstorming, superpowers:diagnosing-superpowers, superpowers:dispatching-parallel-agents, superpowers:executing-plans, superpowers:finishing-a-development-branch, superpowers:receiving-code-review, superpowers:requesting-code-review, superpowers:subagent-driven-development, superpowers:systematic-debugging, superpowers:test-driven-development, superpowers:using-git-worktrees, superpowers:using-superpowers, superpowers:verification-before-completion, superpowers:writing-plans, superpowers:writing-skills, dataviz, update-config, keybindings-help, code-review, simplify, fewer-permission-prompts, loop, schedule, eval-builder, claude-api, workflow-authoring, claude-in-chrome, run, plugin-authoring, init, security-review"
+7f29236f:L34,approx 2026-12-28T08:37:55.184Z,≈+0:00:00,run,,main,hook text sent to the model,superpowers,text of hook record 7f29236f:L7
+7f29236f:L67,2026-12-28T08:38:12.054Z,+0:00:17,run,,main,Skill tool call,superpowers:brainstorming,is_error: false
+7f29236f:L69,2026-12-28T08:38:12.076Z,+0:00:17,run,,main,skill text added (invokedSkill),superpowers:brainstorming,"17,595 characters"
+7f29236f:L78,2026-12-28T08:38:17.706Z,+0:00:23,run,,main,API message attributed,superpowers:brainstorming,output tokens 383
+7f29236f:L87,2026-12-28T08:38:24.723Z,+0:00:30,run,,main,API message attributed,superpowers:brainstorming,output tokens 486
+7f29236f:L95,2026-12-28T08:38:32.276Z,+0:00:37,run,,main,API message attributed,superpowers:brainstorming,output tokens 127
+7f29236f:L108,2026-12-28T08:38:36.526Z,+0:00:42,run,,main,API message attributed,superpowers:brainstorming,output tokens 344
+7f29236f:L117,2026-12-28T08:39:17.573Z,+0:01:23,run,,main,API message attributed,superpowers:brainstorming,output tokens 195
+7f29236f:L130,2026-12-28T08:39:23.666Z,+0:01:29,run,,main,API message attributed,superpowers:brainstorming,output tokens 164
+7f29236f:L135,2026-12-28T08:39:26.781Z,+0:01:32,run,,main,API message attributed,superpowers:brainstorming,output tokens 278
+7f29236f:L149,2026-12-28T08:40:18.360Z,+0:02:23,run,,main,API message attributed,superpowers:brainstorming,"output tokens 4,844"
+7f29236f:L169,2026-12-28T08:40:33.771Z,+0:02:39,run,,main,API message attributed,superpowers:brainstorming,"output tokens 2,241"
+7f29236f:L190,2026-12-28T08:40:46.390Z,+0:02:52,run,,main,API message attributed,superpowers:brainstorming,"output tokens 1,956"
+7f29236f:L197,2026-12-28T08:41:01.440Z,+0:03:07,run,,main,API message attributed,superpowers:brainstorming,"output tokens 1,687"
+7f29236f:L211,2026-12-28T08:41:16.395Z,+0:03:22,run,,main,API message attributed,superpowers:brainstorming,"output tokens 4,904"
+7f29236f:L228,2026-12-28T08:41:54.797Z,+0:04:00,run,,main,API message attributed,superpowers:brainstorming,"output tokens 4,553"
+7f29236f:L242,2026-12-28T08:42:27.128Z,+0:04:32,run,,main,API message attributed,superpowers:brainstorming,"output tokens 2,206"
+7f29236f:L249,2026-12-28T08:42:45.283Z,+0:04:50,run,,main,API message attributed,superpowers:brainstorming,output tokens 747
+7f29236f:L265,2026-12-28T08:42:53.777Z,+0:04:59,run,,main,API message attributed,superpowers:brainstorming,"output tokens 2,561"
+7f29236f:L281,2026-12-28T08:43:14.645Z,+0:05:20,run,,main,API message attributed,superpowers:brainstorming,output tokens 555
+7f29236f:L295,2026-12-28T08:43:19.686Z,+0:05:25,run,,main,API message attributed,superpowers:brainstorming,"output tokens 12,207"
+7f29236f:L325,2026-12-28T08:44:46.390Z,+0:06:52,run,,main,API message attributed,superpowers:brainstorming,output tokens 145
+7f29236f:L332,2026-12-28T08:44:50.108Z,+0:06:55,run,,main,API message attributed,superpowers:brainstorming,output tokens 292
+7f29236f:L341,2026-12-28T08:45:09.438Z,+0:07:15,run,,main,API message attributed,superpowers:brainstorming,"output tokens 2,007"
+7f29236f:L342,2026-12-28T08:45:09.441Z,+0:07:15,run,,main,named in agent text,run,
+7f29236f:L360,2026-12-28T08:45:28.281Z,+0:07:33,run,,main,API message attributed,superpowers:brainstorming,"output tokens 4,530"
+7f29236f:L383,2026-12-28T08:46:04.580Z,+0:08:10,run,,main,API message attributed,superpowers:brainstorming,"output tokens 9,456"
+7f29236f:L401,2026-12-28T08:47:03.536Z,+0:09:09,run,,main,API message attributed,superpowers:brainstorming,"output tokens 5,011"
+7f29236f:L415,2026-12-28T08:47:39.064Z,+0:09:44,run,,main,API message attributed,superpowers:brainstorming,output tokens 156
+7f29236f:L422,2026-12-28T08:47:44.331Z,+0:09:49,run,,main,API message attributed,superpowers:brainstorming,output tokens 295
+7f29236f:L430,2026-12-28T08:48:41.976Z,+0:10:47,run,,main,API message attributed,superpowers:brainstorming,"output tokens 5,098"
+7f29236f:L448,2026-12-28T08:48:47.219Z,+0:10:52,run,,main,API message attributed,superpowers:brainstorming,"output tokens 6,692"
+7f29236f:L467,2026-12-28T08:49:38.880Z,+0:11:44,run,,main,API message attributed,superpowers:brainstorming,"output tokens 5,437"
+7f29236f:L481,2026-12-28T08:50:17.278Z,+0:12:22,run,,main,API message attributed,superpowers:brainstorming,"output tokens 1,919"
+7f29236f:L489,2026-12-28T08:50:37.860Z,+0:12:43,run,,main,API message attributed,superpowers:brainstorming,"output tokens 4,032"
+7f29236f:L504,2026-12-28T08:51:04.179Z,+0:13:09,run,,main,API message attributed,superpowers:brainstorming,"output tokens 3,247"
+7f29236f:L520,2026-12-28T08:51:30.313Z,+0:13:35,run,,main,API message attributed,superpowers:brainstorming,output tokens 740
+7f29236f:L528,2026-12-28T08:51:39.101Z,+0:13:44,run,,main,API message attributed,superpowers:brainstorming,"output tokens 4,992"
+7f29236f:L542,2026-12-28T08:52:12.278Z,+0:14:17,run,,main,API message attributed,superpowers:brainstorming,"output tokens 2,561"
+7f29236f:L555,2026-12-28T08:52:32.860Z,+0:14:38,run,,main,API message attributed,superpowers:brainstorming,output tokens 665
+7f29236f:L568,2026-12-28T08:52:45.458Z,+0:14:51,run,,main,API message attributed,superpowers:brainstorming,"output tokens 5,823"
+7f29236f:L580,2026-12-28T08:53:23.104Z,+0:15:28,run,,main,API message attributed,superpowers:brainstorming,output tokens 388
+7f29236f:L589,2026-12-28T08:53:38.011Z,+0:15:43,run,,main,API message attributed,superpowers:brainstorming,"output tokens 1,720"
+7f29236f:L603,2026-12-28T08:53:40.917Z,+0:15:46,run,,main,API message attributed,superpowers:brainstorming,"output tokens 2,292"
+7f29236f:L621,2026-12-28T08:53:57.642Z,+0:16:03,run,,main,API message attributed,superpowers:brainstorming,"output tokens 3,481"
+7f29236f:L634,2026-12-28T08:54:25.091Z,+0:16:30,run,,main,API message attributed,superpowers:brainstorming,"output tokens 3,133"
+7f29236f:L650,2026-12-28T08:54:46.202Z,+0:16:51,run,,main,API message attributed,superpowers:brainstorming,"output tokens 2,795"
+7f29236f:L668,2026-12-28T08:55:05.949Z,+0:17:11,run,,main,API message attributed,superpowers:brainstorming,"output tokens 3,096"
+7f29236f:L685,2026-12-28T08:55:30.470Z,+0:17:36,run,,main,API message attributed,superpowers:brainstorming,"output tokens 6,678"
+7f29236f:L702,2026-12-28T08:56:15.164Z,+0:18:20,run,,main,API message attributed,superpowers:brainstorming,"output tokens 6,636"
+7f29236f:L730,2026-12-28T08:57:01.104Z,+0:19:06,run,,main,API message attributed,superpowers:brainstorming,"output tokens 1,452"
+7f29236f:L741,2026-12-28T08:57:15.030Z,+0:19:20,run,,main,API message attributed,superpowers:brainstorming,output tokens 758
+7f29236f:L755,2026-12-28T08:57:28.046Z,+0:19:33,run,,main,API message attributed,superpowers:brainstorming,"output tokens 1,705"
+7f29236f:L775,2026-12-28T08:57:39.961Z,+0:19:45,run,,main,API message attributed,superpowers:brainstorming,output tokens 285
+7f29236f:L784,2026-12-28T08:57:52.470Z,+0:19:58,run,,main,API message attributed,superpowers:brainstorming,output tokens 329
+7f29236f:L785,2026-12-28T08:57:52.473Z,+0:19:58,run,,main,named in agent text,run,
+7f29236f:L786,2026-12-28T08:57:53.374Z,+0:19:58,run,,main,Skill tool call,run,is_error: false
+7f29236f:L788,2026-12-28T08:57:53.406Z,+0:19:59,run,,main,skill text added (invokedSkill),run,"3,448 characters"
+7f29236f:L798,2026-12-28T08:57:56.331Z,+0:20:01,run,,main,API message attributed,run,output tokens 167
+7f29236f:L803,2026-12-28T08:57:59.328Z,+0:20:04,run,,main,API message attributed,run,output tokens 278
+7f29236f:L812,2026-12-28T08:58:35.462Z,+0:20:41,run,,main,API message attributed,run,output tokens 336
+7f29236f:L828,2026-12-28T08:58:46.355Z,+0:20:51,run,,main,API message attributed,run,"output tokens 1,582"
+7f29236f:L833,2026-12-28T08:59:02.773Z,+0:21:08,run,,main,API message attributed,run,output tokens 886
+7f29236f:L848,2026-12-28T08:59:07.946Z,+0:21:13,run,,main,API message attributed,run,"output tokens 2,073"
+7f29236f:L855,2026-12-28T08:59:28.508Z,+0:21:34,run,,main,API message attributed,run,output tokens 326
+7f29236f:L868,2026-12-28T08:59:39.657Z,+0:21:45,run,,main,API message attributed,run,output tokens 957
+7f29236f:L874,2026-12-28T08:59:51.652Z,+0:21:57,run,,main,API message attributed,run,output tokens 215
+7f29236f:L886,2026-12-28T08:59:55.030Z,+0:22:00,run,,main,API message attributed,run,output tokens 174
+7f29236f:L901,2026-12-28T09:00:05.987Z,+0:22:11,run,,main,API message attributed,run,"output tokens 1,590"
+7f29236f:L907,2026-12-28T09:00:22.940Z,+0:22:28,run,,main,API message attributed,run,output tokens 190
+7f29236f:L922,2026-12-28T09:00:30.152Z,+0:22:35,run,,main,API message attributed,run,output tokens 632
+7f29236f:L932,2026-12-28T09:00:35.848Z,+0:22:41,run,,main,API message attributed,run,output tokens 942
+7f29236f:L946,2026-12-28T09:00:50.505Z,+0:22:56,run,,main,API message attributed,run,output tokens 209
+7f29236f:L962,2026-12-28T09:00:59.359Z,+0:23:04,run,,main,API message attributed,run,"output tokens 2,229"
+7f29236f:L977,2026-12-28T09:01:16.677Z,+0:23:22,run,,main,API message attributed,run,"output tokens 1,113"
+7f29236f:L986,2026-12-28T09:02:08.294Z,+0:24:13,run,,main,API message attributed,run,"output tokens 1,443"
+7f29236f:L1001,2026-12-28T09:02:58.159Z,+0:25:03,run,,main,API message attributed,run,output tokens 370
+7f29236f:L1009,2026-12-28T09:03:15.536Z,+0:25:21,run,,main,API message attributed,run,output tokens 777
+7f29236f:L1023,2026-12-28T09:03:34.275Z,+0:25:39,run,,main,API message attributed,run,output tokens 174
+7f29236f:L1041,2026-12-28T09:03:49.224Z,+0:25:54,run,,main,API message attributed,run,"output tokens 1,753"
+7f29236f:L1058,2026-12-28T09:04:07.551Z,+0:26:13,run,,main,API message attributed,run,output tokens 660
+7f29236f:L1067,2026-12-28T09:04:21.667Z,+0:26:27,run,,main,API message attributed,run,"output tokens 1,999"
+7f29236f:L1068,2026-12-28T09:04:21.671Z,+0:26:27,run,,main,named in agent text,run,
+7f29236f:L1081,2026-12-28T09:04:39.418Z,+0:26:45,run,,main,API message attributed,run,output tokens 532
+7f29236f:L1089,2026-12-28T09:04:46.190Z,+0:26:51,run,,main,API message attributed,run,output tokens 273
+7f29236f:L1091,2026-12-28T09:04:46.516Z,+0:26:52,run,,main,Skill tool call,superpowers:requesting-code-review,is_error: false
+7f29236f:L1093,2026-12-28T09:04:46.546Z,+0:26:52,run,,main,skill text added (invokedSkill),superpowers:requesting-code-review,"2,514 characters"
+7f29236f:L1097,2026-12-28T09:04:50.427Z,+0:26:56,run,,main,API message attributed,superpowers:requesting-code-review,output tokens 145
+7f29236f:L1097,2026-12-28T09:04:50.427Z,+0:26:56,run,,main,skill file read,requesting-code-review,Bash
+7f29236f:L1108,2026-12-28T09:04:53.498Z,+0:26:59,run,,main,API message attributed,superpowers:requesting-code-review,"output tokens 1,631"
+7f29236f:L1121,2026-12-28T09:05:09.690Z,+0:27:15,run,,main,API message attributed,superpowers:requesting-code-review,"output tokens 5,207"
+7f29236f:L1138,2026-12-28T09:06:00.927Z,+0:28:06,run,,main,API message attributed,superpowers:requesting-code-review,"output tokens 3,821"
+7f29236f:L1151,2026-12-28T09:06:39.085Z,+0:28:44,run,,main,API message attributed,superpowers:requesting-code-review,output tokens 517
+7f29236f:L1158,2026-12-28T09:06:47.966Z,+0:28:53,run,,main,API message attributed,superpowers:requesting-code-review,output tokens 228
+7f29236f:L1167,2026-12-28T09:06:52.213Z,+0:28:57,run,,main,API message attributed,superpowers:requesting-code-review,output tokens 278
+7f29236f:L1182,2026-12-28T09:07:15.152Z,+0:29:20,run,,main,API message attributed,superpowers:requesting-code-review,output tokens 234
+7f29236f:L1193,2026-12-28T09:07:27.361Z,+0:29:32,run,,main,API message attributed,superpowers:requesting-code-review,output tokens 306
+7f29236f:L1199,2026-12-28T09:07:37.869Z,+0:29:43,run,,main,API message attributed,superpowers:requesting-code-review,output tokens 957
+7f29236f:L1211,2026-12-28T09:07:46.967Z,+0:29:52,run,,main,API message attributed,superpowers:requesting-code-review,output tokens 81
+7f29236f:L1467,2026-12-28T09:13:52.823Z,+0:35:58,run,,main,named in agent text,run,

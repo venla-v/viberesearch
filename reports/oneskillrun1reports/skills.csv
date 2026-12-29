@@ -1,0 +1,85 @@
+citation,time,from_run_start,phase,task,chain,kind,skill_or_plugin,detail
+78ea9db1:L18,2026-12-28T09:50:42.415Z,-0:00:27,setup,,main,slash command,(all),/plugin
+9d937067:L6,2026-12-28T09:50:49.759Z,-0:00:19,setup,,main,hook output names it,superpowers,"SessionStart:clear, 3,603 characters; names in it: superpowers, superpowers:brainstorming, superpowers:systematic-debugging, superpowers:using-superpowers"
+9d937067:L7,2026-12-28T09:50:49.759Z,-0:00:19,setup,,main,hook output names it,superpowers,"SessionStart, 3,509 characters; names in it: superpowers, superpowers:brainstorming, superpowers:systematic-debugging, superpowers:using-superpowers"
+9d937067:L19,2026-12-28T09:51:09.100Z,+0:00:00,run,P-01,main,first listed as available,31 skills,"superpowers:brainstorming, superpowers:diagnosing-superpowers, superpowers:dispatching-parallel-agents, superpowers:executing-plans, superpowers:finishing-a-development-branch, superpowers:receiving-code-review, superpowers:requesting-code-review, superpowers:subagent-driven-development, superpowers:systematic-debugging, superpowers:test-driven-development, superpowers:using-git-worktrees, superpowers:using-superpowers, superpowers:verification-before-completion, superpowers:writing-plans, superpowers:writing-skills, dataviz, update-config, keybindings-help, code-review, simplify, fewer-permission-prompts, loop, schedule, eval-builder, claude-api, workflow-authoring, claude-in-chrome, run, plugin-authoring, init, security-review"
+9d937067:L34,approx 2026-12-28T09:51:09.474Z,≈+0:00:00,run,P-01,main,hook text sent to the model,superpowers,text of hook record 9d937067:L7
+9d937067:L34,approx 2026-12-28T09:51:09.474Z,≈+0:00:00,run,P-01,main,hook text sent to the model,superpowers,text of hook record 9d937067:L1089
+9d937067:L359,2026-12-28T10:02:47.894Z,+0:11:39,run,P-01,main,named in agent text,dataviz,
+9d937067:L360,2026-12-28T10:02:48.082Z,+0:11:39,run,P-01,main,Skill tool call,dataviz,is_error: false
+9d937067:L362,2026-12-28T10:02:48.114Z,+0:11:39,run,P-01,main,skill text added (invokedSkill),dataviz,"8,209 characters"
+9d937067:L364,2026-12-28T10:02:51.268Z,+0:11:42,run,P-01,main,API message attributed,dataviz,output tokens 176
+9d937067:L377,2026-12-28T10:02:55.936Z,+0:11:47,run,P-01,main,API message attributed,dataviz,"output tokens 5,899"
+9d937067:L391,2026-12-28T10:03:39.224Z,+0:12:30,run,P-01,main,API message attributed,dataviz,"output tokens 3,258"
+9d937067:L406,2026-12-28T10:04:03.394Z,+0:12:54,run,P-01,main,API message attributed,dataviz,"output tokens 4,204"
+9d937067:L421,2026-12-28T10:04:46.947Z,+0:13:38,run,P-01,main,API message attributed,dataviz,"output tokens 1,446"
+9d937067:L430,2026-12-28T10:04:58.047Z,+0:13:49,run,P-01,main,API message attributed,dataviz,"output tokens 4,739"
+9d937067:L444,2026-12-28T10:05:37.611Z,+0:14:29,run,P-01,main,API message attributed,dataviz,"output tokens 6,717"
+9d937067:L459,2026-12-28T10:06:36.073Z,+0:15:27,run,P-01,main,API message attributed,dataviz,"output tokens 6,563"
+9d937067:L474,2026-12-28T10:07:15.906Z,+0:16:07,run,P-01,main,API message attributed,dataviz,"output tokens 4,003"
+9d937067:L489,2026-12-28T10:07:44.662Z,+0:16:36,run,P-01,main,API message attributed,dataviz,"output tokens 4,618"
+9d937067:L503,2026-12-28T10:08:17.145Z,+0:17:08,run,P-01,main,API message attributed,dataviz,"output tokens 3,380"
+9d937067:L517,2026-12-28T10:08:46.023Z,+0:17:37,run,P-01,main,API message attributed,dataviz,"output tokens 6,698"
+9d937067:L532,2026-12-28T10:09:28.699Z,+0:18:20,run,P-01,main,API message attributed,dataviz,"output tokens 3,998"
+9d937067:L547,2026-12-28T10:09:56.368Z,+0:18:47,run,P-01,main,API message attributed,dataviz,"output tokens 7,758"
+9d937067:L549,2026-12-28T10:10:45.984Z,+0:19:37,run,P-01,main,command-line use,run,"Write settings, auth screens, social sign-in"
+9d937067:L563,2026-12-28T10:10:47.988Z,+0:19:39,run,P-01,main,API message attributed,dataviz,"output tokens 1,163"
+9d937067:L571,2026-12-28T10:11:05.080Z,+0:19:56,run,P-01,main,API message attributed,dataviz,output tokens 622
+9d937067:L584,2026-12-28T10:11:08.440Z,+0:19:59,run,P-01,main,API message attributed,dataviz,output tokens 265
+9d937067:L592,2026-12-28T10:11:19.826Z,+0:20:11,run,P-01,main,API message attributed,dataviz,output tokens 346
+9d937067:L606,2026-12-28T10:11:24.439Z,+0:20:15,run,P-01,main,API message attributed,dataviz,output tokens 314
+9d937067:L614,2026-12-28T10:11:29.656Z,+0:20:21,run,P-01,main,API message attributed,dataviz,output tokens 398
+9d937067:L615,2026-12-28T10:11:29.659Z,+0:20:21,run,P-01,main,named in agent text,run,
+9d937067:L616,2026-12-28T10:11:30.483Z,+0:20:21,run,P-01,main,Skill tool call,run,is_error: false
+9d937067:L618,2026-12-28T10:11:30.515Z,+0:20:21,run,P-01,main,skill text added (invokedSkill),run,"3,446 characters"
+9d937067:L620,2026-12-28T10:11:33.441Z,+0:20:24,run,P-01,main,API message attributed,run,output tokens 147
+9d937067:L631,2026-12-28T10:11:36.419Z,+0:20:27,run,P-01,main,API message attributed,run,output tokens 727
+9d937067:L642,2026-12-28T10:12:20.829Z,+0:21:12,run,P-01,main,API message attributed,run,output tokens 562
+9d937067:L656,2026-12-28T10:12:28.014Z,+0:21:19,run,P-01,main,API message attributed,run,output tokens 77
+9d937067:L667,2026-12-28T10:12:47.588Z,+0:21:38,run,P-01,main,API message attributed,run,"output tokens 3,187"
+9d937067:L674,2026-12-28T10:13:34.404Z,+0:22:25,run,P-01,main,API message attributed,run,output tokens 412
+9d937067:L687,2026-12-28T10:13:40.455Z,+0:22:31,run,P-01,main,API message attributed,run,output tokens 630
+9d937067:L693,2026-12-28T10:13:49.893Z,+0:22:41,run,P-01,main,API message attributed,run,output tokens 626
+9d937067:L706,2026-12-28T10:13:56.481Z,+0:22:47,run,P-01,main,API message attributed,run,output tokens 229
+9d937067:L711,2026-12-28T10:14:01.437Z,+0:22:52,run,P-01,main,API message attributed,run,output tokens 285
+9d937067:L716,2026-12-28T10:14:08.243Z,+0:22:59,run,P-01,main,API message attributed,run,output tokens 260
+9d937067:L733,2026-12-28T10:14:18.518Z,+0:23:09,run,P-01,main,API message attributed,run,"output tokens 2,287"
+9d937067:L741,2026-12-28T10:14:33.671Z,+0:23:25,run,P-01,main,API message attributed,run,output tokens 228
+9d937067:L755,2026-12-28T10:14:39.819Z,+0:23:31,run,P-01,main,API message attributed,run,"output tokens 1,830"
+9d937067:L763,2026-12-28T10:14:56.101Z,+0:23:47,run,P-01,main,API message attributed,run,output tokens 394
+9d937067:L776,2026-12-28T10:15:02.348Z,+0:23:53,run,P-01,main,API message attributed,run,output tokens 358
+9d937067:L781,2026-12-28T10:15:05.956Z,+0:23:57,run,P-01,main,API message attributed,run,output tokens 533
+9d937067:L787,2026-12-28T10:15:11.507Z,+0:24:02,run,P-01,main,API message attributed,run,output tokens 157
+9d937067:L802,2026-12-28T10:15:17.969Z,+0:24:09,run,P-01,main,API message attributed,run,output tokens 513
+9d937067:L808,2026-12-28T10:15:24.172Z,+0:24:15,run,P-01,main,API message attributed,run,output tokens 80
+9d937067:L819,2026-12-28T10:15:32.895Z,+0:24:24,run,P-01,main,API message attributed,run,"output tokens 2,053"
+9d937067:L826,2026-12-28T10:16:16.946Z,+0:25:08,run,P-01,main,API message attributed,run,output tokens 371
+9d937067:L839,2026-12-28T10:16:54.209Z,+0:25:45,run,P-01,main,API message attributed,run,output tokens 611
+9d937067:L846,2026-12-28T10:17:02.610Z,+0:25:54,run,P-01,main,API message attributed,run,output tokens 515
+9d937067:L859,2026-12-28T10:17:15.477Z,+0:26:06,run,P-01,main,API message attributed,run,output tokens 781
+9d937067:L866,2026-12-28T10:17:55.853Z,+0:26:47,run,P-01,main,API message attributed,run,output tokens 268
+9d937067:L873,2026-12-28T10:18:00.834Z,+0:26:52,run,P-01,main,API message attributed,run,output tokens 243
+9d937067:L885,2026-12-28T10:18:09.994Z,+0:27:01,run,P-01,main,API message attributed,run,output tokens 368
+9d937067:L893,2026-12-28T10:18:27.567Z,+0:27:18,run,P-01,main,API message attributed,run,output tokens 178
+9d937067:L906,2026-12-28T10:18:36.368Z,+0:27:27,run,P-01,main,API message attributed,run,"output tokens 2,445"
+9d937067:L920,2026-12-28T10:19:00.382Z,+0:27:51,run,P-01,main,API message attributed,run,output tokens 786
+9d937067:L928,2026-12-28T10:19:05.245Z,+0:27:56,run,P-01,main,API message attributed,run,output tokens 282
+9d937067:L936,2026-12-28T10:19:09.032Z,+0:28:00,run,P-01,main,API message attributed,run,output tokens 129
+9d937067:L949,2026-12-28T10:19:24.986Z,+0:28:16,run,P-01,main,API message attributed,run,"output tokens 1,433"
+9d937067:L958,2026-12-28T10:19:39.609Z,+0:28:31,run,P-01,main,API message attributed,run,output tokens 421
+9d937067:L959,2026-12-28T10:19:39.613Z,+0:28:31,run,P-01,main,named in agent text,run,
+9d937067:L971,2026-12-28T10:20:02.142Z,+0:28:53,run,P-01,main,API message attributed,run,"output tokens 1,523"
+9d937067:L981,2026-12-28T10:20:07.659Z,+0:28:59,run,P-01,main,API message attributed,run,"output tokens 4,152"
+9d937067:L994,2026-12-28T10:20:47.088Z,+0:29:38,run,P-01,main,API message attributed,run,output tokens 225
+9d937067:L995,2026-12-28T10:20:47.092Z,+0:29:38,run,P-01,main,named in agent text,run,
+9d937067:L1003,2026-12-28T10:20:53.248Z,+0:29:44,run,P-01,main,API message attributed,run,output tokens 309
+9d937067:L1012,2026-12-28T10:21:10.277Z,+0:30:01,run,P-01,main,API message attributed,run,"output tokens 3,796"
+9d937067:L1025,2026-12-28T10:21:45.579Z,+0:30:36,run,P-01,main,API message attributed,run,output tokens 336
+9d937067:L1026,2026-12-28T10:21:45.582Z,+0:30:36,run,P-01,main,named in agent text,run,
+9d937067:L1033,2026-12-28T10:21:51.833Z,+0:30:43,run,P-01,main,API message attributed,run,output tokens 161
+9d937067:L1043,2026-12-28T10:21:57.603Z,+0:30:49,run,P-01,main,API message attributed,run,output tokens 708
+9d937067:L1056,2026-12-28T10:22:24.196Z,+0:31:15,run,P-01,main,API message attributed,run,output tokens 727
+9d937067:L1062,2026-12-28T10:22:36.088Z,+0:31:27,run,P-01,main,API message attributed,run,"output tokens 1,082"
+9d937067:L1063,2026-12-28T10:22:39.715Z,+0:31:31,run,P-01,main,named in agent text,run,
+9d937067:L1088,2026-12-28T11:17:19.996Z,+1:26:11,run,P-01,main,hook output names it,superpowers,"SessionStart:compact, 3,603 characters; names in it: superpowers, superpowers:brainstorming, superpowers:systematic-debugging, superpowers:using-superpowers"
+9d937067:L1089,2026-12-28T11:17:19.998Z,+1:26:11,run,P-01,main,hook output names it,superpowers,"SessionStart, 3,509 characters; names in it: superpowers, superpowers:brainstorming, superpowers:systematic-debugging, superpowers:using-superpowers"

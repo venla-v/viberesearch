@@ -1,0 +1,25 @@
+{
+  "name": "gymlog-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.ts",
+    "dev": "node --env-file-if-exists=.env --watch src/index.ts",
+    "test": "node --test --test-reporter=spec test/",
+    "typecheck": "tsc --noEmit",
+    "backup": "node --env-file-if-exists=.env src/backup.ts"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "jose": "^6.3.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^24.0.0",
+    "typescript": "~6.0.3"
+  }
+}

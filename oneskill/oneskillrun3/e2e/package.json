@@ -1,0 +1,12 @@
+{
+  "name": "liftlog-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "playwright install chromium",
+    "test": "node acceptance.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}

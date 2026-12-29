@@ -1,0 +1,23 @@
+node_modules/
+.DS_Store
+*.log
+
+# secrets / local config
+.env
+.env.*
+!.env.example
+
+# server data (database, dev encryption key, backups)
+server/data/
+
+# Expo / build output
+app/.expo/
+app/dist/
+app/web-build/
+app/ios/
+app/android/
+app/expo-env.d.ts
+*.tsbuildinfo
+
+# e2e artefacts
+e2e/*.png

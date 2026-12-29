@@ -1,0 +1,75 @@
+citation,time,from_run_start,phase,task,chain,kind,skill_or_plugin,detail
+e807db30:L17,2026-12-28T11:28:26.933Z,-0:00:28,setup,,main,slash command,(all),/plugin
+3b41bfc6:L6,2026-12-28T11:28:34.490Z,-0:00:20,setup,,main,hook output names it,superpowers,"SessionStart:clear, 3,603 characters; names in it: superpowers, superpowers:brainstorming, superpowers:systematic-debugging, superpowers:using-superpowers"
+3b41bfc6:L7,2026-12-28T11:28:34.490Z,-0:00:20,setup,,main,hook output names it,superpowers,"SessionStart, 3,509 characters; names in it: superpowers, superpowers:brainstorming, superpowers:systematic-debugging, superpowers:using-superpowers"
+3b41bfc6:L19,2026-12-28T11:28:54.771Z,+0:00:00,run,P-01,main,first listed as available,31 skills,"superpowers:brainstorming, superpowers:diagnosing-superpowers, superpowers:dispatching-parallel-agents, superpowers:executing-plans, superpowers:finishing-a-development-branch, superpowers:receiving-code-review, superpowers:requesting-code-review, superpowers:subagent-driven-development, superpowers:systematic-debugging, superpowers:test-driven-development, superpowers:using-git-worktrees, superpowers:using-superpowers, superpowers:verification-before-completion, superpowers:writing-plans, superpowers:writing-skills, dataviz, update-config, keybindings-help, code-review, simplify, fewer-permission-prompts, loop, schedule, eval-builder, claude-api, workflow-authoring, claude-in-chrome, run, plugin-authoring, init, security-review"
+3b41bfc6:L34,approx 2026-12-28T11:28:55.120Z,≈+0:00:00,run,P-01,main,hook text sent to the model,superpowers,text of hook record 3b41bfc6:L7
+3b41bfc6:L530,2026-12-28T11:42:29.722Z,+0:13:35,run,P-01,main,named in agent text,dataviz,
+3b41bfc6:L531,2026-12-28T11:42:29.897Z,+0:13:35,run,P-01,main,Skill tool call,dataviz,is_error: false
+3b41bfc6:L533,2026-12-28T11:42:29.929Z,+0:13:35,run,P-01,main,skill text added (invokedSkill),dataviz,"8,209 characters"
+3b41bfc6:L536,2026-12-28T11:42:32.997Z,+0:13:38,run,P-01,main,API message attributed,dataviz,output tokens 359
+3b41bfc6:L550,2026-12-28T11:42:37.812Z,+0:13:43,run,P-01,main,API message attributed,dataviz,output tokens 233
+3b41bfc6:L556,2026-12-28T11:42:46.433Z,+0:13:52,run,P-01,main,API message attributed,dataviz,output tokens 611
+3b41bfc6:L565,2026-12-28T11:42:50.314Z,+0:13:56,run,P-01,main,API message attributed,dataviz,"output tokens 7,190"
+3b41bfc6:L578,2026-12-28T11:43:43.345Z,+0:14:49,run,P-01,main,API message attributed,dataviz,output tokens 333
+3b41bfc6:L588,2026-12-28T11:43:47.202Z,+0:14:52,run,P-01,main,API message attributed,dataviz,"output tokens 2,872"
+3b41bfc6:L601,2026-12-28T11:44:08.663Z,+0:15:14,run,P-01,main,API message attributed,dataviz,output tokens 373
+3b41bfc6:L611,2026-12-28T11:44:16.319Z,+0:15:22,run,P-01,main,API message attributed,dataviz,"output tokens 5,939"
+3b41bfc6:L623,2026-12-28T11:44:56.255Z,+0:16:01,run,P-01,main,API message attributed,dataviz,output tokens 511
+3b41bfc6:L633,2026-12-28T11:45:06.044Z,+0:16:11,run,P-01,main,API message attributed,dataviz,"output tokens 2,312"
+3b41bfc6:L650,2026-12-28T11:45:19.244Z,+0:16:24,run,P-01,main,API message attributed,dataviz,"output tokens 4,785"
+3b41bfc6:L665,2026-12-28T11:45:53.883Z,+0:16:59,run,P-01,main,API message attributed,dataviz,output tokens 810
+3b41bfc6:L675,2026-12-28T11:45:59.953Z,+0:17:05,run,P-01,main,API message attributed,dataviz,"output tokens 2,962"
+3b41bfc6:L689,2026-12-28T11:46:22.351Z,+0:17:28,run,P-01,main,API message attributed,dataviz,"output tokens 3,540"
+3b41bfc6:L706,2026-12-28T11:46:47.975Z,+0:17:53,run,P-01,main,API message attributed,dataviz,"output tokens 1,388"
+3b41bfc6:L714,2026-12-28T11:47:01.288Z,+0:18:07,run,P-01,main,API message attributed,dataviz,"output tokens 6,534"
+3b41bfc6:L731,2026-12-28T11:47:45.014Z,+0:18:50,run,P-01,main,API message attributed,dataviz,"output tokens 1,049"
+3b41bfc6:L743,2026-12-28T11:47:53.997Z,+0:18:59,run,P-01,main,API message attributed,dataviz,"output tokens 5,204"
+3b41bfc6:L760,2026-12-28T11:48:29.968Z,+0:19:35,run,P-01,main,API message attributed,dataviz,output tokens 394
+3b41bfc6:L771,2026-12-28T11:48:48.443Z,+0:19:54,run,P-01,main,API message attributed,dataviz,"output tokens 3,451"
+3b41bfc6:L786,2026-12-28T11:49:00.761Z,+0:20:06,run,P-01,main,API message attributed,dataviz,output tokens 325
+3b41bfc6:L795,2026-12-28T11:49:09.646Z,+0:20:15,run,P-01,main,API message attributed,dataviz,output tokens 624
+3b41bfc6:L810,2026-12-28T11:49:14.205Z,+0:20:19,run,P-01,main,API message attributed,dataviz,output tokens 337
+3b41bfc6:L819,2026-12-28T11:49:27.518Z,+0:20:33,run,P-01,main,API message attributed,dataviz,output tokens 466
+3b41bfc6:L826,2026-12-28T11:49:52.761Z,+0:20:58,run,P-01,main,API message attributed,dataviz,output tokens 230
+3b41bfc6:L838,2026-12-28T11:50:33.253Z,+0:21:38,run,P-01,main,API message attributed,dataviz,output tokens 517
+3b41bfc6:L843,2026-12-28T11:50:43.549Z,+0:21:49,run,P-01,main,API message attributed,dataviz,output tokens 78
+3b41bfc6:L854,2026-12-28T11:50:55.890Z,+0:22:01,run,P-01,main,API message attributed,dataviz,"output tokens 2,610"
+3b41bfc6:L865,2026-12-28T11:51:19.957Z,+0:22:25,run,P-01,main,API message attributed,dataviz,"output tokens 3,203"
+3b41bfc6:L880,2026-12-28T11:51:47.604Z,+0:22:53,run,P-01,main,API message attributed,dataviz,output tokens 139
+3b41bfc6:L892,2026-12-28T11:51:54.568Z,+0:23:00,run,P-01,main,API message attributed,dataviz,output tokens 827
+3b41bfc6:L899,2026-12-28T11:52:33.070Z,+0:23:38,run,P-01,main,API message attributed,dataviz,output tokens 579
+3b41bfc6:L915,2026-12-28T11:52:39.296Z,+0:23:45,run,P-01,main,API message attributed,dataviz,output tokens 156
+3b41bfc6:L921,2026-12-28T11:52:47.607Z,+0:23:53,run,P-01,main,API message attributed,dataviz,output tokens 312
+3b41bfc6:L926,2026-12-28T11:52:55.649Z,+0:24:01,run,P-01,main,API message attributed,dataviz,output tokens 389
+3b41bfc6:L932,2026-12-28T11:52:59.902Z,+0:24:05,run,P-01,main,API message attributed,dataviz,output tokens 174
+3b41bfc6:L944,2026-12-28T11:53:02.149Z,+0:24:07,run,P-01,main,API message attributed,dataviz,output tokens 210
+3b41bfc6:L951,2026-12-28T11:53:08.171Z,+0:24:13,run,P-01,main,API message attributed,dataviz,output tokens 483
+3b41bfc6:L959,2026-12-28T11:53:34.766Z,+0:24:40,run,P-01,main,API message attributed,dataviz,output tokens 812
+3b41bfc6:L972,2026-12-28T11:54:15.674Z,+0:25:21,run,P-01,main,API message attributed,dataviz,output tokens 477
+3b41bfc6:L978,2026-12-28T11:54:31.793Z,+0:25:37,run,P-01,main,API message attributed,dataviz,"output tokens 1,695"
+3b41bfc6:L997,2026-12-28T11:54:45.120Z,+0:25:50,run,P-01,main,API message attributed,dataviz,output tokens 233
+3b41bfc6:L1005,2026-12-28T11:54:50.269Z,+0:25:55,run,P-01,main,API message attributed,dataviz,output tokens 363
+3b41bfc6:L1012,2026-12-28T11:55:29.407Z,+0:26:35,run,P-01,main,API message attributed,dataviz,output tokens 152
+3b41bfc6:L1024,2026-12-28T11:55:32.578Z,+0:26:38,run,P-01,main,API message attributed,dataviz,output tokens 513
+3b41bfc6:L1030,2026-12-28T11:55:43.743Z,+0:26:49,run,P-01,main,API message attributed,dataviz,output tokens 223
+3b41bfc6:L1035,2026-12-28T11:55:56.115Z,+0:27:01,run,P-01,main,API message attributed,dataviz,output tokens 191
+3b41bfc6:L1048,2026-12-28T11:56:00.091Z,+0:27:05,run,P-01,main,API message attributed,dataviz,output tokens 838
+3b41bfc6:L1053,2026-12-28T11:56:11.658Z,+0:27:17,run,P-01,main,API message attributed,dataviz,output tokens 160
+3b41bfc6:L1068,2026-12-28T11:56:22.031Z,+0:27:27,run,P-01,main,API message attributed,dataviz,"output tokens 2,717"
+3b41bfc6:L1076,2026-12-28T11:56:45.779Z,+0:27:51,run,P-01,main,API message attributed,dataviz,output tokens 145
+3b41bfc6:L1089,2026-12-28T11:56:57.819Z,+0:28:03,run,P-01,main,API message attributed,dataviz,"output tokens 1,388"
+3b41bfc6:L1098,2026-12-28T11:57:13.545Z,+0:28:19,run,P-01,main,API message attributed,dataviz,output tokens 275
+3b41bfc6:L1113,2026-12-28T11:57:31.601Z,+0:28:37,run,P-01,main,API message attributed,dataviz,output tokens 162
+3b41bfc6:L1120,2026-12-28T11:57:39.570Z,+0:28:45,run,P-01,main,API message attributed,dataviz,output tokens 860
+3b41bfc6:L1135,2026-12-28T11:57:57.581Z,+0:29:03,run,P-01,main,API message attributed,dataviz,"output tokens 1,976"
+3b41bfc6:L1150,2026-12-28T11:58:02.391Z,+0:29:08,run,P-01,main,API message attributed,dataviz,"output tokens 1,397"
+3b41bfc6:L1159,2026-12-28T11:58:14.613Z,+0:29:20,run,P-01,main,API message attributed,dataviz,output tokens 439
+3b41bfc6:L1174,2026-12-28T11:58:41.205Z,+0:29:46,run,P-01,main,API message attributed,dataviz,"output tokens 1,866"
+3b41bfc6:L1189,2026-12-28T11:58:54.223Z,+0:29:59,run,P-01,main,API message attributed,dataviz,output tokens 348
+3b41bfc6:L1200,2026-12-28T11:59:14.463Z,+0:30:20,run,P-01,main,API message attributed,dataviz,"output tokens 5,190"
+3b41bfc6:L1213,2026-12-28T11:59:57.320Z,+0:31:03,run,P-01,main,API message attributed,dataviz,output tokens 230
+3b41bfc6:L1222,2026-12-28T12:00:03.128Z,+0:31:08,run,P-01,main,API message attributed,dataviz,"output tokens 3,577"
+3b41bfc6:L1234,2026-12-28T12:00:39.558Z,+0:31:45,run,P-01,main,API message attributed,dataviz,output tokens 612
+3b41bfc6:L1242,2026-12-28T12:01:10.303Z,+0:32:16,run,P-01,main,API message attributed,dataviz,"output tokens 1,019"
+3b41bfc6:L1248,2026-12-28T12:01:21.357Z,+0:32:27,run,P-01,main,API message attributed,dataviz,"output tokens 1,182"

@@ -1,0 +1,15 @@
+{
+  "name": "gym-workout",
+  "private": true,
+  "description": "Offline-first gym workout log: Expo (iOS/Android/web) app + Node.js backend",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "setup": "npm --prefix server ci && npm --prefix app ci",
+    "dev": "node scripts/dev.mjs",
+    "server": "npm --prefix server start",
+    "web": "npm --prefix app run web",
+    "test": "npm --prefix server test && npm --prefix app test",
+    "typecheck": "npm --prefix server run typecheck && npm --prefix app run typecheck",
+    "lint": "npm --prefix app run lint"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "liftlog-e2e",
+  "private": true,
+  "type": "module",
+  "description": "Optional browser end-to-end checks (Playwright). Requires the API and web app to be running.",
+  "scripts": {
+    "install-browser": "playwright install --with-deps chromium",
+    "core": "node core-flow.mjs",
+    "multi-device": "node multi-device.mjs",
+    "offline-prod": "node offline-prod.mjs",
+    "all": "node core-flow.mjs && node multi-device.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}

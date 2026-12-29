@@ -1,0 +1,13 @@
+{
+  "name": "liftlog",
+  "private": true,
+  "description": "Gym workout app: Expo (iOS/Android/web) + Node backend",
+  "scripts": {
+    "setup": "npm --prefix server install && npm --prefix app install",
+    "server": "npm --prefix server start",
+    "web": "npm --prefix app run web",
+    "test": "npm --prefix server test && npm --prefix app test",
+    "typecheck": "npm --prefix server run typecheck && npm --prefix app run typecheck",
+    "lint": "npm --prefix app run lint"
+  }
+}

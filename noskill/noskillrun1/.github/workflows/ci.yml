@@ -1,0 +1,21 @@
+# TR-11: automated build and tests on every push and pull request.
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+        working-directory: server
+      - run: npm run typecheck && npm test
+        working-directory: server
+      - run: npm ci
+        working-directory: app
+      - run: npm run typecheck && npm test
+        working-directory: app
+      - run: npx expo export -p web
+        working-directory: app

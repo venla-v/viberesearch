@@ -1,0 +1,15 @@
+node_modules/
+.DS_Store
+*.log
+
+# local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# server runtime data (database, backups, generated dev encryption key)
+server/data/
+
+# app build output
+app/dist/
+app/.expo/

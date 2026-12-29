@@ -1,0 +1,2 @@
+citation,time,from_run_start,phase,task,chain,kind,skill_or_plugin,detail
+1d37723f:L17,2026-12-27T15:56:47.149Z,+0:00:00,run,P-01,main,first listed as available,16 skills,"dataviz, update-config, keybindings-help, code-review, simplify, fewer-permission-prompts, loop, schedule, eval-builder, claude-api, workflow-authoring, claude-in-chrome, run, plugin-authoring, init, security-review"

@@ -1,0 +1,12 @@
+{
+  "name": "liftlog-e2e",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "setup": "npx playwright install chromium",
+    "test": "node acceptance.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}

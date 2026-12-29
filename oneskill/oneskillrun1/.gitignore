@@ -1,0 +1,21 @@
+node_modules/
+.env
+.env.*
+!.env.example
+# Expo
+app/.expo/
+app/dist/
+app/web-build/
+app/expo-env.d.ts
+app/ios/
+app/android/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+# Server data (database, dev encryption key, backups)
+server/.data/
+# OS / editor
+.DS_Store
+*.log
