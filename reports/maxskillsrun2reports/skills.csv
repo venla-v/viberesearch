@@ -1,0 +1,109 @@
+citation,time,from_run_start,phase,task,chain,kind,skill_or_plugin,detail
+d4321ec2:L7,2026-12-28T13:15:21.870Z,-0:04:04,setup,,main,slash command,(all),/plugin
+d4321ec2:L14,2026-12-28T13:15:34.772Z,-0:03:51,setup,,main,slash command,ponytail,/plugin marketplace add DietrichGebert/ponytail
+d4321ec2:L18,2026-12-28T13:15:34.823Z,-0:03:51,setup,,main,slash command,(all),/reload-plugins
+d4321ec2:L22,2026-12-28T13:15:44.595Z,-0:03:41,setup,,main,slash command,ponytail,/plugin install ponytail@ponytail
+d4321ec2:L29,2026-12-28T13:16:25.608Z,-0:03:00,setup,,main,slash command,taste-skill,/plugin marketplace add Leonxlnx/taste-skill
+d4321ec2:L33,2026-12-28T13:16:25.653Z,-0:03:00,setup,,main,slash command,(all),/reload-plugins
+d4321ec2:L37,2026-12-28T13:16:34.904Z,-0:02:51,setup,,main,slash command,taste-skill,/plugin install taste-skill@taste-skill
+d4321ec2:L46,2026-12-28T13:16:40.484Z,-0:02:45,setup,P-01,main,first listed as available,38 skills,"superpowers:brainstorming, superpowers:diagnosing-superpowers, superpowers:dispatching-parallel-agents, superpowers:executing-plans, superpowers:finishing-a-development-branch, superpowers:receiving-code-review, superpowers:requesting-code-review, superpowers:subagent-driven-development, superpowers:systematic-debugging, superpowers:test-driven-development, superpowers:using-git-worktrees, superpowers:using-superpowers, superpowers:verification-before-completion, superpowers:writing-plans, superpowers:writing-skills, ponytail:ponytail, ponytail:ponytail-audit, ponytail:ponytail-debt, ponytail:ponytail-gain, ponytail:ponytail-help, ponytail:ponytail-review, taste-skill:design-taste-frontend, taste-skill:taste-copywriting, dataviz, update-config, keybindings-help, code-review, simplify, fewer-permission-prompts, loop, schedule, eval-builder, claude-api, workflow-authoring, run, plugin-authoring, init, security-review"
+d4321ec2:L76,2026-12-28T13:16:43.777Z,-0:02:42,setup,P-01,main,command-line use,playwright-cli,Check for playwright-cli and install its skills
+d4321ec2:L91,2026-12-28T13:16:46.962Z,-0:02:39,setup,P-01,main,named in agent text,playwright-cli,
+d4321ec2:L97,2026-12-28T13:16:50.703Z,-0:02:35,setup,P-01,main,command-line use,playwright-cli,Install Microsoft's Playwright CLI and its skills
+d4321ec2:L113,2026-12-28T13:18:36.057Z,-0:00:50,setup,P-01,main,command-line use,playwright-cli,Test that the installed browser launches
+d4321ec2:L118,2026-12-28T13:18:43.300Z,-0:00:43,setup,P-01,main,named in agent text,playwright-cli,
+252c5136:L6,2026-12-28T13:19:16.887Z,-0:00:09,setup,,main,hook output names it,superpowers,"SessionStart:clear, 3,603 characters; names in it: superpowers, superpowers:brainstorming, superpowers:systematic-debugging, superpowers:using-superpowers"
+252c5136:L7,2026-12-28T13:19:17.045Z,-0:00:09,setup,,main,hook output names it,ponytail,"SessionStart:clear, 6,493 characters; names in it: ponytail"
+252c5136:L8,2026-12-28T13:19:17.047Z,-0:00:09,setup,,main,hook output names it,superpowers,"SessionStart, 3,509 characters; names in it: superpowers, superpowers:brainstorming, superpowers:systematic-debugging, superpowers:using-superpowers"
+252c5136:L20,2026-12-28T13:19:25.883Z,+0:00:00,run,P-02,main,first listed as available,1 skills,playwright-cli
+252c5136:L36,approx 2026-12-28T13:19:26.127Z,≈+0:00:00,run,P-02,main,hook text sent to the model,ponytail,text of hook record 252c5136:L7
+252c5136:L36,approx 2026-12-28T13:19:26.127Z,≈+0:00:00,run,P-02,main,hook text sent to the model,superpowers,text of hook record 252c5136:L8
+252c5136:L70,2026-12-28T13:19:46.673Z,+0:00:21,run,P-02,main,Skill tool call,superpowers:brainstorming,is_error: false
+252c5136:L72,2026-12-28T13:19:46.709Z,+0:00:21,run,P-02,main,skill text added (invokedSkill),superpowers:brainstorming,"17,595 characters"
+252c5136:L74,2026-12-28T13:19:52.817Z,+0:00:27,run,P-02,main,API message attributed,superpowers:brainstorming,output tokens 353
+252c5136:L76,2026-12-28T13:19:52.824Z,+0:00:27,run,P-02,main,Skill tool call,dataviz,is_error: false
+252c5136:L78,2026-12-28T13:19:52.896Z,+0:00:27,run,P-02,main,skill text added (invokedSkill),dataviz,"8,209 characters"
+252c5136:L88,2026-12-28T13:19:56.125Z,+0:00:30,run,P-02,main,API message attributed,dataviz,output tokens 180
+252c5136:L93,2026-12-28T13:19:59.575Z,+0:00:34,run,P-02,main,API message attributed,dataviz,output tokens 272
+252c5136:L108,2026-12-28T13:20:13.133Z,+0:00:47,run,P-02,main,API message attributed,dataviz,output tokens 237
+252c5136:L114,2026-12-28T13:30:47.267Z,+0:11:21,run,P-02,main,API message attributed,dataviz,"output tokens 3,039"
+252c5136:L121,2026-12-28T13:31:52.374Z,+0:12:26,run,P-02,main,API message attributed,dataviz,output tokens 189
+252c5136:L136,2026-12-28T13:31:56.587Z,+0:12:31,run,P-02,main,API message attributed,dataviz,"output tokens 2,250"
+252c5136:L154,2026-12-28T13:32:13.403Z,+0:12:48,run,P-02,main,API message attributed,dataviz,"output tokens 5,737"
+252c5136:L183,2026-12-28T13:33:01.809Z,+0:13:36,run,P-02,main,API message attributed,dataviz,"output tokens 1,628"
+252c5136:L200,2026-12-28T13:33:12.882Z,+0:13:47,run,P-02,main,API message attributed,dataviz,"output tokens 5,251"
+252c5136:L217,2026-12-28T13:34:04.078Z,+0:14:38,run,P-02,main,API message attributed,dataviz,"output tokens 1,188"
+252c5136:L227,2026-12-28T13:34:49.613Z,+0:15:24,run,P-02,main,API message attributed,dataviz,"output tokens 7,795"
+252c5136:L257,2026-12-28T13:35:24.876Z,+0:15:59,run,P-02,main,API message attributed,dataviz,output tokens 333
+252c5136:L266,2026-12-28T13:35:31.632Z,+0:16:06,run,P-02,main,API message attributed,dataviz,output tokens 264
+252c5136:L285,2026-12-28T13:36:16.672Z,+0:16:51,run,P-02,main,API message attributed,dataviz,"output tokens 7,803"
+252c5136:L306,2026-12-28T13:37:12.406Z,+0:17:47,run,P-02,main,API message attributed,dataviz,"output tokens 2,027"
+252c5136:L323,2026-12-28T13:37:40.069Z,+0:18:14,run,P-02,main,API message attributed,dataviz,"output tokens 2,045"
+252c5136:L330,2026-12-28T13:37:45.572Z,+0:18:20,run,P-02,main,API message attributed,dataviz,"output tokens 3,447"
+252c5136:L343,2026-12-28T13:38:13.217Z,+0:18:47,run,P-02,main,API message attributed,dataviz,output tokens 319
+252c5136:L352,2026-12-28T13:38:26.330Z,+0:19:00,run,P-02,main,API message attributed,dataviz,"output tokens 3,843"
+252c5136:L366,2026-12-28T13:39:09.336Z,+0:19:43,run,P-02,main,API message attributed,dataviz,"output tokens 4,822"
+252c5136:L383,2026-12-28T13:39:33.036Z,+0:20:07,run,P-02,main,API message attributed,dataviz,"output tokens 1,850"
+252c5136:L397,2026-12-28T13:39:49.997Z,+0:20:24,run,P-02,main,API message attributed,dataviz,"output tokens 3,632"
+252c5136:L410,2026-12-28T13:40:17.227Z,+0:20:51,run,P-02,main,API message attributed,dataviz,"output tokens 2,085"
+252c5136:L416,2026-12-28T13:40:33.613Z,+0:21:08,run,P-02,main,API message attributed,dataviz,output tokens 427
+252c5136:L434,2026-12-28T13:40:47.434Z,+0:21:22,run,P-02,main,API message attributed,dataviz,"output tokens 3,812"
+252c5136:L448,2026-12-28T13:41:13.983Z,+0:21:48,run,P-02,main,API message attributed,dataviz,"output tokens 2,671"
+252c5136:L460,2026-12-28T13:41:34.051Z,+0:22:08,run,P-02,main,API message attributed,dataviz,output tokens 201
+252c5136:L469,2026-12-28T13:41:37.713Z,+0:22:12,run,P-02,main,API message attributed,dataviz,"output tokens 2,045"
+252c5136:L483,2026-12-28T13:41:56.354Z,+0:22:30,run,P-02,main,API message attributed,dataviz,output tokens 248
+252c5136:L492,2026-12-28T13:42:32.816Z,+0:23:07,run,P-02,main,API message attributed,dataviz,output tokens 145
+252c5136:L499,2026-12-28T13:43:04.036Z,+0:23:38,run,P-02,main,API message attributed,dataviz,output tokens 211
+252c5136:L514,2026-12-28T13:46:10.074Z,+0:26:44,run,P-02,main,API message attributed,dataviz,output tokens 279
+252c5136:L525,2026-12-28T13:49:39.512Z,+0:30:14,run,P-02,main,API message attributed,dataviz,output tokens 375
+252c5136:L542,2026-12-28T13:53:07.895Z,+0:33:42,run,P-02,main,API message attributed,dataviz,output tokens 342
+252c5136:L551,2026-12-28T13:53:47.634Z,+0:34:22,run,P-02,main,API message attributed,dataviz,output tokens 114
+252c5136:L553,2026-12-28T13:53:47.724Z,+0:34:22,run,P-02,main,Skill tool call,playwright-cli,is_error: false
+252c5136:L555,2026-12-28T13:53:48.403Z,+0:34:23,run,P-02,main,skill text added (invokedSkill),playwright-cli,"17,581 characters"
+252c5136:L566,2026-12-28T13:53:54.566Z,+0:34:29,run,P-02,main,API message attributed,playwright-cli,output tokens 356
+252c5136:L571,2026-12-28T13:54:38.720Z,+0:35:13,run,P-02,main,API message attributed,playwright-cli,output tokens 135
+252c5136:L578,2026-12-28T13:54:43.439Z,+0:35:18,run,P-02,main,API message attributed,playwright-cli,output tokens 160
+252c5136:L582,2026-12-28T13:55:31.412Z,+0:36:06,run,P-02,main,API message attributed,playwright-cli,output tokens 119
+252c5136:L587,2026-12-28T13:55:34.785Z,+0:36:09,run,P-02,main,API message attributed,playwright-cli,output tokens 245
+252c5136:L600,2026-12-28T13:56:11.375Z,+0:36:45,run,P-02,main,API message attributed,playwright-cli,output tokens 192
+252c5136:L600,2026-12-28T13:56:11.375Z,+0:36:45,run,P-02,main,command-line use,playwright-cli,Open app in browser and snapshot
+252c5136:L604,2026-12-28T13:57:17.368Z,+0:37:51,run,P-02,main,API message attributed,playwright-cli,output tokens 149
+252c5136:L609,2026-12-28T13:57:20.109Z,+0:37:54,run,P-02,main,API message attributed,playwright-cli,output tokens 218
+252c5136:L611,2026-12-28T13:57:21.047Z,+0:37:55,run,P-02,main,command-line use,playwright-cli,Open app in Chromium
+252c5136:L618,2026-12-28T13:57:56.420Z,+0:38:31,run,P-02,main,API message attributed,playwright-cli,output tokens 149
+252c5136:L618,2026-12-28T13:57:56.420Z,+0:38:31,run,P-02,main,command-line use,playwright-cli,Show browser launch error
+252c5136:L631,2026-12-28T13:58:00.970Z,+0:38:35,run,P-02,main,API message attributed,playwright-cli,output tokens 227
+252c5136:L638,2026-12-28T13:58:07.727Z,+0:38:42,run,P-02,main,API message attributed,playwright-cli,output tokens 159
+252c5136:L643,2026-12-28T13:59:20.028Z,+0:39:54,run,P-02,main,API message attributed,playwright-cli,output tokens 164
+252c5136:L643,2026-12-28T13:59:20.028Z,+0:39:54,run,P-02,main,command-line use,playwright-cli,Open app in Chromium
+252c5136:L650,2026-12-28T14:00:29.717Z,+0:41:04,run,P-02,main,API message attributed,playwright-cli,output tokens 118
+252c5136:L650,2026-12-28T14:00:29.717Z,+0:41:04,run,P-02,main,command-line use,playwright-cli,Read console and page snapshot
+252c5136:L663,2026-12-28T14:00:34.773Z,+0:41:09,run,P-02,main,API message attributed,playwright-cli,output tokens 192
+252c5136:L665,2026-12-28T14:00:35.397Z,+0:41:10,run,P-02,main,command-line use,playwright-cli,Open new template editor
+252c5136:L672,2026-12-28T14:00:44.708Z,+0:41:19,run,P-02,main,API message attributed,playwright-cli,output tokens 194
+252c5136:L679,2026-12-28T14:00:50.846Z,+0:41:25,run,P-02,main,API message attributed,playwright-cli,output tokens 400
+252c5136:L692,2026-12-28T14:01:03.351Z,+0:41:37,run,P-02,main,API message attributed,playwright-cli,output tokens 76
+252c5136:L703,2026-12-28T14:01:06.006Z,+0:41:40,run,P-02,main,API message attributed,playwright-cli,output tokens 325
+252c5136:L712,2026-12-28T14:01:13.223Z,+0:41:47,run,P-02,main,API message attributed,playwright-cli,output tokens 300
+252c5136:L719,2026-12-28T14:01:41.342Z,+0:42:15,run,P-02,main,API message attributed,playwright-cli,output tokens 523
+252c5136:L734,2026-12-28T14:02:01.827Z,+0:42:36,run,P-02,main,API message attributed,playwright-cli,output tokens 159
+252c5136:L741,2026-12-28T14:02:06.115Z,+0:42:40,run,P-02,main,API message attributed,playwright-cli,output tokens 355
+252c5136:L749,2026-12-28T14:02:11.865Z,+0:42:46,run,P-02,main,API message attributed,playwright-cli,output tokens 74
+252c5136:L760,2026-12-28T14:02:14.207Z,+0:42:48,run,P-02,main,API message attributed,playwright-cli,output tokens 304
+252c5136:L769,2026-12-28T14:02:20.961Z,+0:42:55,run,P-02,main,API message attributed,playwright-cli,output tokens 488
+252c5136:L778,2026-12-28T14:02:37.963Z,+0:43:12,run,P-02,main,API message attributed,playwright-cli,output tokens 490
+252c5136:L793,2026-12-28T14:03:11.756Z,+0:43:46,run,P-02,main,API message attributed,playwright-cli,output tokens 810
+252c5136:L801,2026-12-28T14:03:36.169Z,+0:44:10,run,P-02,main,API message attributed,playwright-cli,output tokens 75
+252c5136:L813,2026-12-28T14:03:42.067Z,+0:44:16,run,P-02,main,API message attributed,playwright-cli,"output tokens 1,597"
+252c5136:L824,2026-12-28T14:04:30.708Z,+0:45:05,run,P-02,main,API message attributed,playwright-cli,"output tokens 1,053"
+252c5136:L839,2026-12-28T14:04:37.875Z,+0:45:12,run,P-02,main,API message attributed,playwright-cli,output tokens 340
+252c5136:L846,2026-12-28T14:06:23.785Z,+0:46:58,run,P-02,main,API message attributed,playwright-cli,output tokens 308
+252c5136:L852,2026-12-28T14:08:36.163Z,+0:49:10,run,P-02,main,API message attributed,playwright-cli,output tokens 852
+252c5136:L867,2026-12-28T14:08:57.567Z,+0:49:32,run,P-02,main,API message attributed,playwright-cli,output tokens 328
+252c5136:L875,2026-12-28T14:09:04.119Z,+0:49:38,run,P-02,main,API message attributed,playwright-cli,output tokens 75
+252c5136:L886,2026-12-28T14:09:07.056Z,+0:49:41,run,P-02,main,API message attributed,playwright-cli,output tokens 548
+252c5136:L895,2026-12-28T14:09:20.609Z,+0:49:55,run,P-02,main,API message attributed,playwright-cli,output tokens 194
+252c5136:L895,2026-12-28T14:09:20.609Z,+0:49:55,run,P-02,main,command-line use,playwright-cli,"Check CSV, stop browser and servers"
+252c5136:L901,2026-12-28T14:09:24.601Z,+0:49:59,run,P-02,main,API message attributed,playwright-cli,output tokens 359
+252c5136:L919,2026-12-28T14:09:54.196Z,+0:50:28,run,P-02,main,API message attributed,playwright-cli,"output tokens 4,871"
+252c5136:L946,2026-12-28T14:14:55.401Z,+0:55:30,run,P-02,main,API message attributed,playwright-cli,"output tokens 1,122"
