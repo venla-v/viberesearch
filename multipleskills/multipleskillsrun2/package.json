@@ -1,0 +1,13 @@
+{
+  "name": "gymlog",
+  "private": true,
+  "description": "GymLog: offline-first gym workout log (Expo app + Node API)",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "setup": "npm --prefix server install && npm --prefix mobile install",
+    "server": "npm --prefix server start",
+    "web": "npm --prefix mobile run web",
+    "test": "npm --prefix server test && npm --prefix mobile test",
+    "typecheck": "npm --prefix server run typecheck && npm --prefix mobile run typecheck"
+  }
+}

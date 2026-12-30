@@ -1,0 +1,15 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: npm test
+        working-directory: server
+      - run: npm ci && npx tsc --noEmit && npx expo lint && npm test -- --ci
+        working-directory: mobile
+      - run: npx expo export --platform web
+        working-directory: mobile

@@ -1,0 +1,12 @@
+{
+  "name": "gym-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node src/index.js",
+    "backup": "node src/backup.js",
+    "test": "node --test test/"
+  }
+}
