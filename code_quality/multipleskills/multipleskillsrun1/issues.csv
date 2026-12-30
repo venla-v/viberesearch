@@ -1,0 +1,11 @@
+key,rule,severity,type,file,line,message,effort,tags
+AaLGWqNinrVe8YlHf4_A,typescript:S7773,MINOR,CODE_SMELL,multipleskills/multipleskillsrun1/app/src/WorkoutEditor.tsx,15,Prefer `Number.parseFloat` over `parseFloat`.,2min,convention;editable-source;es2015
+AaLGWqNinrVe8YlHf4_B,typescript:S7773,MINOR,CODE_SMELL,multipleskills/multipleskillsrun1/app/src/WorkoutEditor.tsx,23,Prefer `Number.parseFloat` over `parseFloat`.,2min,convention;editable-source;es2015
+AaLGWqNcnrVe8YlHf4-7,typescript:S7773,MINOR,CODE_SMELL,multipleskills/multipleskillsrun1/app/src/screens/Stats.tsx,61,Prefer `Number.parseFloat` over `parseFloat`.,2min,convention;editable-source;es2015
+AaLGWqNcnrVe8YlHf4-8,typescript:S7773,MINOR,CODE_SMELL,multipleskills/multipleskillsrun1/app/src/screens/Stats.tsx,61,Prefer `Number.isNaN` over `isNaN`.,2min,convention;editable-source;es2015
+AaLGWqNcnrVe8YlHf4-9,typescript:S7773,MINOR,CODE_SMELL,multipleskills/multipleskillsrun1/app/src/screens/Stats.tsx,127,Prefer `Number.parseFloat` over `parseFloat`.,2min,convention;editable-source;es2015
+AaLGWqNdnrVe8YlHf4--,typescript:S7773,MINOR,CODE_SMELL,multipleskills/multipleskillsrun1/app/src/screens/Templates.tsx,44,Prefer `Number.parseFloat` over `parseFloat`.,2min,convention;editable-source;es2015
+AaLGWqNhnrVe8YlHf4-_,typescript:S9383,MAJOR,BUG,multipleskills/multipleskillsrun1/app/src/store.tsx,40,"Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",5min,async;es2017;promise;type-dependent
+AaLGWqNknrVe8YlHf4_C,javascript:S5122,MAJOR,VULNERABILITY,multipleskills/multipleskillsrun1/server/src/app.js,64,Make sure that enabling CORS is safe here.,4h,cwe;express.js;former-hotspot
+AaLGWqNknrVe8YlHf4_D,javascript:S8786,MAJOR,CODE_SMELL,multipleskills/multipleskillsrun1/server/src/app.js,70,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",20min,performance;regex
+AaLGWqNknrVe8YlHf4_E,jssecurity:S5145,MINOR,VULNERABILITY,multipleskills/multipleskillsrun1/server/src/index.js,21,Log Injection via unsanitized user input,30min,cwe

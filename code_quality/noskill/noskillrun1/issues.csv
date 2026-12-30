@@ -1,0 +1,17 @@
+key,rule,severity,type,file,line,message,effort,tags
+AaLGWqLfnrVe8YlHf49-,githubactions:S6505,MAJOR,VULNERABILITY,noskill/noskillrun1/.github/workflows/ci.yml,12,"Omitting ""--ignore-scripts"" allows lifecycle scripts to run during package installation.",30min,cwe;former-hotspot
+AaLGWqLfnrVe8YlHf49_,githubactions:S6505,MAJOR,VULNERABILITY,noskill/noskillrun1/.github/workflows/ci.yml,16,"Omitting ""--ignore-scripts"" allows lifecycle scripts to run during package installation.",30min,cwe;former-hotspot
+AaLGWqLfnrVe8YlHf4-A,githubactions:S6505,MAJOR,VULNERABILITY,noskill/noskillrun1/.github/workflows/ci.yml,20,"""npx"" can install packages on-demand and run their lifecycle scripts.",30min,cwe;former-hotspot
+AaLGWqLfnrVe8YlHf4-B,githubactions:S8543,MAJOR,VULNERABILITY,noskill/noskillrun1/.github/workflows/ci.yml,20,Define exact package version to avoid installing unverified releases.,1h,
+AaLGWqLZnrVe8YlHf492,javascript:S9383,MAJOR,BUG,noskill/noskillrun1/app/public/sw.js,30,"Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",5min,async;es2017;promise;type-dependent
+AaLGWqLZnrVe8YlHf493,javascript:S9383,MAJOR,BUG,noskill/noskillrun1/app/public/sw.js,44,"Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",5min,async;es2017;promise;type-dependent
+AaLGWqKlnrVe8YlHf49y,typescript:S7767,MAJOR,CODE_SMELL,noskill/noskillrun1/app/src/core/id.ts,6,Use `Math.trunc` instead of `| 0`.,5min,confusing;es2015
+AaLGWqLVnrVe8YlHf49z,typescript:S7773,MINOR,CODE_SMELL,noskill/noskillrun1/app/src/core/units.ts,33,Prefer `Number.NaN` over `NaN`.,2min,convention;editable-source;es2015
+AaLGWqLVnrVe8YlHf490,typescript:S7773,MINOR,CODE_SMELL,noskill/noskillrun1/app/src/core/units.ts,41,Prefer `Number.NaN` over `NaN`.,2min,convention;editable-source;es2015
+AaLGWqLYnrVe8YlHf491,typescript:S7737,MINOR,CODE_SMELL,noskill/noskillrun1/app/src/i18n/index.ts,31,Do not use an object literal as default for parameter `opts`.,5min,confusing;editable-source;pitfall
+AaLGWqLenrVe8YlHf498,javascript:S2068,MAJOR,VULNERABILITY,noskill/noskillrun1/e2e/acceptance.js,141,Review this potentially hard-coded password.,30min,cwe;former-hotspot;secret
+AaLGWqLenrVe8YlHf499,text:S8564,MAJOR,VULNERABILITY,noskill/noskillrun1/e2e/package.json,,"Dependency versions are not predictable if the lock file (package-lock.json, npm-shrinkwrap.json, bun.lock, bun.lockb, pnpm-lock.yaml or yarn.lock) is missing.",5min,
+AaLGWqLcnrVe8YlHf497,tssecurity:S8706,MAJOR,VULNERABILITY,noskill/noskillrun1/server/scripts/restore.ts,12,Connection String Injection via faulty LLM-supplied CLI arguments,30min,cwe
+AaLGWqLcnrVe8YlHf496,tssecurity:S8707,MAJOR,VULNERABILITY,noskill/noskillrun1/server/scripts/restore.ts,27,Path Traversal via faulty LLM-supplied CLI arguments,30min,cwe
+AaLGWqLanrVe8YlHf494,typescript:S2871,CRITICAL,BUG,noskill/noskillrun1/server/src/merge.ts,46,"Provide a compare function that depends on ""String.localeCompare"", to reliably sort elements alphabetically.",10min,bad-practice;type-dependent
+AaLGWqLbnrVe8YlHf495,typescript:S8786,MAJOR,CODE_SMELL,noskill/noskillrun1/server/src/security.ts,51,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",20min,performance;regex

@@ -1,0 +1,15 @@
+metric,noskill run1,noskill run2,noskill run3,noskill avg,oneskill run1,oneskill run2,oneskill run3,oneskill avg,multipleskills run1,multipleskills run2,multipleskills run3,multipleskills avg,maxskills run1,maxskills run2,maxskills run3,maxskills avg
+issues_exported,16,9,18,14.33,7,11,10,9.33,10,10,13,11,4,4,6,4.67
+ncloc,6598,5243,8439,6760,5839,6126,6113,6026,1889,4942,2561,3130.67,2005,2136,2296,2145.67
+bugs,3,1,2,2,2,0,1,1,1,3,4,2.67,2,1,4,2.33
+vulnerabilities,8,5,7,6.67,1,6,6,4.33,2,2,8,4,1,1,1,1
+code_smells,5,3,9,5.67,4,5,3,4,7,5,1,4.33,1,2,1,1.33
+security_hotspots,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+duplicated_lines_density,1.30,0.70,1.20,1.07,1.60,0.70,0.50,0.93,0,0.60,0,0.20,0,0,0,0
+complexity,1720,1467,1935,1707.33,1547,1546,1457,1516.67,740,1532,934,1068.67,760,794,889,814.33
+cognitive_complexity,867,717,982,855.33,767,731,638,712,275,742,335,450.67,249,269,356,291.33
+sqale_index,34,27,90,50.33,44,52,30,42,32,70,20,40.67,20,22,20,20.67
+reliability_rating,4,3,3,3.33,3,1,4,2.67,3,3,3,3,3,3,3,3
+security_rating,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2
+sqale_rating,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+coverage,,,,,,,,,,,,,,,,

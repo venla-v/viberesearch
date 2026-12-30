@@ -1,0 +1,19 @@
+key,rule,severity,type,file,line,message,effort,tags
+AaLGWqMfnrVe8YlHf4-b,javascript:S9383,MAJOR,BUG,noskill/noskillrun3/app/public/sw.js,35,"Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",5min,async;es2017;promise;type-dependent
+AaLGWqMfnrVe8YlHf4-c,javascript:S9383,MAJOR,BUG,noskill/noskillrun3/app/public/sw.js,50,"Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",5min,async;es2017;promise;type-dependent
+AaLGWqMenrVe8YlHf4-Z,jssecurity:S8707,MAJOR,VULNERABILITY,noskill/noskillrun3/app/scripts/serve-web.mjs,31,Path Traversal via faulty LLM-supplied CLI arguments,30min,cwe
+AaLGWqMenrVe8YlHf4-a,jssecurity:S8707,MAJOR,VULNERABILITY,noskill/noskillrun3/app/scripts/serve-web.mjs,39,Path Traversal via faulty LLM-supplied CLI arguments,30min,cwe
+AaLGWqManrVe8YlHf4-W,typescript:S7767,MAJOR,CODE_SMELL,noskill/noskillrun3/app/src/core/ids.ts,11,Use `Math.trunc` instead of `| 0`.,5min,confusing;es2015
+AaLGWqMZnrVe8YlHf4-V,typescript:S8786,MAJOR,CODE_SMELL,noskill/noskillrun3/app/src/core/units.ts,38,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",20min,performance;regex
+AaLGWqMdnrVe8YlHf4-X,typescript:S6861,CRITICAL,CODE_SMELL,noskill/noskillrun3/app/src/i18n/index.ts,6,"Exporting mutable 'let' binding, use 'const' instead.",5min,
+AaLGWqMdnrVe8YlHf4-Y,typescript:S7737,MINOR,CODE_SMELL,noskill/noskillrun3/app/src/i18n/index.ts,43,Do not use an object literal as default for parameter `opts`.,5min,confusing;editable-source;pitfall
+AaLGWqMSnrVe8YlHf4-S,typescript:S6671,MAJOR,CODE_SMELL,noskill/noskillrun3/app/src/platform/storage.web.ts,16,Expected the Promise rejection reason to be an Error.,5min,type-dependent
+AaLGWqMSnrVe8YlHf4-T,typescript:S6671,MAJOR,CODE_SMELL,noskill/noskillrun3/app/src/platform/storage.web.ts,29,Expected the Promise rejection reason to be an Error.,5min,type-dependent
+AaLGWqMSnrVe8YlHf4-U,typescript:S6671,MAJOR,CODE_SMELL,noskill/noskillrun3/app/src/platform/storage.web.ts,30,Expected the Promise rejection reason to be an Error.,5min,type-dependent
+AaLGWqMgnrVe8YlHf4-d,text:S8564,MAJOR,VULNERABILITY,noskill/noskillrun3/e2e/package.json,,"Dependency versions are not predictable if the lock file (package-lock.json, npm-shrinkwrap.json, bun.lock, bun.lockb, pnpm-lock.yaml or yarn.lock) is missing.",5min,
+AaLGWqMlnrVe8YlHf4-j,tssecurity:S8707,MAJOR,VULNERABILITY,noskill/noskillrun3/server/scripts/backup.ts,17,Path Traversal via faulty LLM-supplied CLI arguments,30min,cwe
+AaLGWqMlnrVe8YlHf4-i,tssecurity:S8706,MAJOR,VULNERABILITY,noskill/noskillrun3/server/scripts/restore.ts,15,Connection String Injection via faulty LLM-supplied CLI arguments,30min,cwe
+AaLGWqMlnrVe8YlHf4-h,tssecurity:S8707,MAJOR,VULNERABILITY,noskill/noskillrun3/server/scripts/restore.ts,24,Path Traversal via faulty LLM-supplied CLI arguments,30min,cwe
+AaLGWqMknrVe8YlHf4-f,typescript:S8786,MAJOR,CODE_SMELL,noskill/noskillrun3/server/src/app.ts,20,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",20min,performance;regex
+AaLGWqMknrVe8YlHf4-g,tssecurity:S5145,MINOR,VULNERABILITY,noskill/noskillrun3/server/src/app.ts,474,Log Injection via unsanitized user input,30min,cwe
+AaLGWqMhnrVe8YlHf4-e,typescript:S8786,MAJOR,CODE_SMELL,noskill/noskillrun3/server/src/oauth.ts,21,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",20min,performance;regex

@@ -1,0 +1,12 @@
+key,rule,severity,type,file,line,message,effort,tags
+AaLGWqODnrVe8YlHf4_U,githubactions:S6505,MAJOR,VULNERABILITY,oneskill/oneskillrun2/.github/workflows/ci.yml,11,"Omitting ""--ignore-scripts"" allows lifecycle scripts to run during package installation.",30min,cwe;former-hotspot
+AaLGWqODnrVe8YlHf4_V,githubactions:S6505,MAJOR,VULNERABILITY,oneskill/oneskillrun2/.github/workflows/ci.yml,15,"Omitting ""--ignore-scripts"" allows lifecycle scripts to run during package installation.",30min,cwe;former-hotspot
+AaLGWqODnrVe8YlHf4_W,githubactions:S6505,MAJOR,VULNERABILITY,oneskill/oneskillrun2/.github/workflows/ci.yml,17,"""npx"" can install packages on-demand and run their lifecycle scripts.",30min,cwe;former-hotspot
+AaLGWqODnrVe8YlHf4_X,githubactions:S8543,MAJOR,VULNERABILITY,oneskill/oneskillrun2/.github/workflows/ci.yml,17,Define exact package version to avoid installing unverified releases.,1h,
+AaLGWqODnrVe8YlHf4_Y,githubactions:S6505,MAJOR,VULNERABILITY,oneskill/oneskillrun2/.github/workflows/ci.yml,19,"""npx"" can install packages on-demand and run their lifecycle scripts.",30min,cwe;former-hotspot
+AaLGWqODnrVe8YlHf4_Z,githubactions:S8543,MAJOR,VULNERABILITY,oneskill/oneskillrun2/.github/workflows/ci.yml,19,Define exact package version to avoid installing unverified releases.,1h,
+AaLGWqN6nrVe8YlHf4_Q,typescript:S7773,MINOR,CODE_SMELL,oneskill/oneskillrun2/app/src/app/(tabs)/stats.tsx,61,Prefer `Number.isNaN` over `isNaN`.,2min,convention;editable-source;es2015
+AaLGWqN2nrVe8YlHf4_P,typescript:S7767,MAJOR,CODE_SMELL,oneskill/oneskillrun2/app/src/core/id.ts,7,Use `Math.trunc` instead of `| 0`.,5min,confusing;es2015
+AaLGWqN_nrVe8YlHf4_R,typescript:S7737,MINOR,CODE_SMELL,oneskill/oneskillrun2/app/src/i18n/index.ts,15,Do not use an object literal as default for parameter `opts`.,5min,confusing;editable-source;pitfall
+AaLGWqOCnrVe8YlHf4_T,typescript:S8786,MAJOR,CODE_SMELL,oneskill/oneskillrun2/server/src/oauth.ts,27,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",20min,performance;regex
+AaLGWqOAnrVe8YlHf4_S,typescript:S8786,MAJOR,CODE_SMELL,oneskill/oneskillrun2/server/src/security.ts,72,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",20min,performance;regex

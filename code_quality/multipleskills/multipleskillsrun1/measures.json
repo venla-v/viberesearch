@@ -1,0 +1,14 @@
+{
+  "bugs": "1",
+  "code_smells": "7",
+  "cognitive_complexity": "275",
+  "complexity": "740",
+  "duplicated_lines_density": "0.0",
+  "ncloc": "1889",
+  "reliability_rating": "3.0",
+  "security_hotspots": "0",
+  "security_rating": "3.0",
+  "sqale_index": "32",
+  "sqale_rating": "1.0",
+  "vulnerabilities": "2"
+}

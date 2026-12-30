@@ -1,0 +1,10 @@
+key,rule,severity,type,file,line,message,effort,tags
+AaLGWqL5nrVe8YlHf4-M,javascript:S9383,MAJOR,BUG,noskill/noskillrun2/app/public/sw.js,19,"Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",5min,async;es2017;promise;type-dependent
+AaLGWqL2nrVe8YlHf4-K,typescript:S7773,MINOR,CODE_SMELL,noskill/noskillrun2/app/src/components/WorkoutEditor.tsx,29,Prefer `Number.NaN` over `NaN`.,2min,convention;editable-source;es2015
+AaLGWqLynrVe8YlHf4-J,typescript:S2245,MAJOR,VULNERABILITY,noskill/noskillrun2/app/src/core/ids.ts,7,Make sure that using this pseudorandom number generator is safe here.,10min,cryptography;cwe;former-hotspot
+AaLGWqL4nrVe8YlHf4-L,typescript:S7737,MINOR,CODE_SMELL,noskill/noskillrun2/app/src/i18n/index.ts,24,Do not use an object literal as default for parameter `opts`.,5min,confusing;editable-source;pitfall
+AaLGWqMRnrVe8YlHf4-Q,javascript:S4036,MINOR,VULNERABILITY,noskill/noskillrun2/scripts/dev.mjs,5,"Make sure the ""PATH"" variable only contains fixed, unwriteable directories.",15min,cwe;former-hotspot
+AaLGWqMRnrVe8YlHf4-R,javascript:S4036,MINOR,VULNERABILITY,noskill/noskillrun2/scripts/dev.mjs,6,"Make sure the ""PATH"" variable only contains fixed, unwriteable directories.",15min,cwe;former-hotspot
+AaLGWqMQnrVe8YlHf4-P,tssecurity:S8707,MAJOR,VULNERABILITY,noskill/noskillrun2/server/scripts/restore.ts,12,Path Traversal via faulty LLM-supplied CLI arguments,30min,cwe
+AaLGWqMOnrVe8YlHf4-O,typescript:S8786,MAJOR,CODE_SMELL,noskill/noskillrun2/server/src/app.ts,17,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",20min,performance;regex
+AaLGWqL7nrVe8YlHf4-N,tssecurity:S5145,MINOR,VULNERABILITY,noskill/noskillrun2/server/src/mailer.ts,21,Log Injection via unsanitized user input,30min,cwe

@@ -1,0 +1,5 @@
+key,rule,severity,type,file,line,message,effort,tags
+AaLGjvDUlpwubVB1ZN-v,typescript:S9383,MAJOR,BUG,maxskills/maxskillsrun1/app/App.tsx,47,"Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",5min,async;es2017;promise;type-dependent
+AaLGjvDUlpwubVB1ZN-w,typescript:S9383,MAJOR,BUG,maxskills/maxskillsrun1/app/App.tsx,59,"Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",5min,async;es2017;promise;type-dependent
+AaLGWqNznrVe8YlHf4_N,javascript:S8786,MAJOR,CODE_SMELL,maxskills/maxskillsrun1/server/src/app.js,51,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",20min,performance;regex
+AaLGWqNznrVe8YlHf4_O,jssecurity:S5145,MINOR,VULNERABILITY,maxskills/maxskillsrun1/server/src/index.js,10,Log Injection via unsanitized user input,30min,cwe

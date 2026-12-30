@@ -1,0 +1,5 @@
+key,rule,severity,type,file,line,message,effort,tags
+AaLGjvDLlpwubVB1ZN-u,javascript:S9383,MAJOR,BUG,maxskills/maxskillsrun2/app/public/sw.js,12,"Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",5min,async;es2017;promise;type-dependent
+AaLGjvCllpwubVB1ZN-t,typescript:S7773,MINOR,CODE_SMELL,maxskills/maxskillsrun2/app/src/core/units.ts,14,Prefer `Number.NaN` over `NaN`.,2min,convention;editable-source;es2015
+AaLGWqNxnrVe8YlHf4_L,javascript:S8786,MAJOR,CODE_SMELL,maxskills/maxskillsrun2/server/src/app.js,97,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",20min,performance;regex
+AaLGWqNxnrVe8YlHf4_M,jssecurity:S5145,MINOR,VULNERABILITY,maxskills/maxskillsrun2/server/src/app.js,148,Log Injection via unsanitized user input,30min,cwe

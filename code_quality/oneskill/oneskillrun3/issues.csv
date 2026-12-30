@@ -1,0 +1,11 @@
+key,rule,severity,type,file,line,message,effort,tags
+AaLGWqOhnrVe8YlHf4_n,githubactions:S6505,MAJOR,VULNERABILITY,oneskill/oneskillrun3/.github/workflows/ci.yml,11,"Omitting ""--ignore-scripts"" allows lifecycle scripts to run during package installation.",30min,cwe;former-hotspot
+AaLGWqOhnrVe8YlHf4_o,githubactions:S6505,MAJOR,VULNERABILITY,oneskill/oneskillrun3/.github/workflows/ci.yml,12,"Omitting ""--ignore-scripts"" allows lifecycle scripts to run during package installation.",30min,cwe;former-hotspot
+AaLGWqOhnrVe8YlHf4_p,githubactions:S6505,MAJOR,VULNERABILITY,oneskill/oneskillrun3/.github/workflows/ci.yml,16,"""npx"" can install packages on-demand and run their lifecycle scripts.",30min,cwe;former-hotspot
+AaLGWqOhnrVe8YlHf4_q,githubactions:S8543,MAJOR,VULNERABILITY,oneskill/oneskillrun3/.github/workflows/ci.yml,16,Define exact package version to avoid installing unverified releases.,1h,
+AaLGWqObnrVe8YlHf4_m,typescript:S7767,MAJOR,CODE_SMELL,oneskill/oneskillrun3/app/src/core/ids.ts,6,Use `Math.trunc` instead of `| 0`.,5min,confusing;es2015
+AaLGWqOanrVe8YlHf4_l,typescript:S2871,CRITICAL,BUG,oneskill/oneskillrun3/app/src/core/sync.ts,101,"Provide a compare function that depends on ""String.localeCompare"", to reliably sort elements alphabetically.",10min,bad-practice;type-dependent
+AaLGWqOYnrVe8YlHf4_k,typescript:S7737,MINOR,CODE_SMELL,oneskill/oneskillrun3/app/src/i18n/index.ts,25,Do not use an object literal as default for parameter `opts`.,5min,confusing;editable-source;pitfall
+AaLGWqOWnrVe8YlHf4_j,tssecurity:S8707,MAJOR,VULNERABILITY,oneskill/oneskillrun3/server/scripts/backup.ts,14,Path Traversal via faulty LLM-supplied CLI arguments,30min,cwe
+AaLGWqOVnrVe8YlHf4_i,typescript:S8786,MAJOR,CODE_SMELL,oneskill/oneskillrun3/server/src/app.ts,41,"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",20min,performance;regex
+AaLGWqOTnrVe8YlHf4_h,tssecurity:S5145,MINOR,VULNERABILITY,oneskill/oneskillrun3/server/src/email.ts,12,Log Injection via unsanitized user input,30min,cwe
